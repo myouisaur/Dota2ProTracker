@@ -2,7 +2,7 @@
 // @name         [Dota2ProTracker] Hero ID Generator
 // @namespace    https://github.com/myouisaur/Dota2ProTracker
 // @icon         https://dota2protracker.com/static/favicon.ico
-// @version      1.4
+// @version      1.5
 // @description  Generates a copyable list of hero IDs based on the heroes currently shown in the table.
 // @author       Xiv
 // @match        *://*.dota2protracker.com/*
@@ -139,7 +139,7 @@
     'Winter Wyvern': 112, 'Arc Warden': 113, 'Monkey King': 114, 'Dark Willow': 119, 'Pangolier': 120,
     'Grimstroke': 121, 'Hoodwink': 123, 'Void Spirit': 126, 'Snapfire': 128, 'Mars': 129,
     'Ringmaster': 131, 'Dawnbreaker': 135, 'Marci': 136, 'Primal Beast': 137, 'Muerta': 138,
-    'Kez': 145, 'Largo': 155,
+    'Kez': 145, 'Bex & Bogg': 150, 'Largo': 155,
   };
 
   // Alternate/legacy display names the site may use that differ from the
